@@ -1,0 +1,50 @@
+# CSCI 2310: Applied Business Technologies I — Professional Technology Portfolio
+
+**Author:** Janica Ricks  
+**Institution:** Ecclesia College (Springdale, AR)  
+**Course:** CSCI 2310 — Applied Business Technologies I (Fall 2026)  
+**Instructor:** Professor Jennifer Steele, MBA, MIS  
+
+---
+
+## Portfolio Overview
+
+This repository serves as my curated career archive for **CSCI 2310: Applied Business Technologies I**. Across the semester, I developed practical business technology competencies in structured written communication, quantitative data modeling, audience-adapted visual storytelling, cloud collaboration, and integrated Microsoft 365 workflow design—grounded in Ecclesia College’s **Practice Truth** standard of ethical stewardship, verification, and accountability.
+
+Rather than functioning as an unorganized archive of rough drafts, this portfolio curates verified deliverables and accompanying **Professional Evidence Statements** demonstrating how individual software skills transfer and integrate across real-world organizational projects for **Ecclesia College (Royals Athletic Complex)** and **Royal Mountain Athletics**.
+
+---
+
+## Repository Structure & Curated Portfolio Artifacts
+
+### 📁 `PPA-01_Business_Document/`
+* **Deliverables:**
+  * `PPA01_ProfessionalDocument_Ricks_Janica.docx` — Executive block business cover letter proposing a 30/60/90-day feasibility review for the **Royals Athletic Complex** to the Ecclesia College Board of Directors, President, and Financial Committee.
+  * `PPA01_EvidenceStatement_Ricks_Janica.pdf` — Concise 183-word evidence statement explaining how visual hierarchy, scannable bolded bullet leads, and fiscal stewardship qualifiers support executive decision-making.
+* **Core Competency:** Transforming a multi-stakeholder organizational need into clear, structured, audience-appropriate written communication in Microsoft Word.
+
+### 📁 `PPA-02_Data_Analysis/`
+* **Deliverables:**
+  * `PPA02_DataAnalysis_Ricks_Janica.xlsx` — Multi-tab Excel financial workbook (`Data`, `Analysis`, and `Report`) classifying 36 monthly records across Fan Merchandise sales income ($67,868) and Athletic Apparel/Training Equipment expenses ($124,824), revealing a -$56,956 annual net deficit.
+  * `PPA02_EvidenceStatement_Ricks_Janica.pdf` — Concise 189-word evidence statement detailing `SUMIFS` and `INDEX/MATCH` formulas, five automated reconciliation checks, and evidence-bounded financial interpretation.
+* **Core Competency:** Structuring, calculating, reconciling, and interpreting operational financial data in Microsoft Excel to support decision-making.
+
+### 📁 `PPA-03_Visual_Presentation/`
+* **Deliverables:**
+  * `PPA03_ProfessionalPresentation_Ricks_Janica.pptx` — 9-slide leadership briefing translating verified ATL-02 financial findings into action-oriented slide titles, quarterly P&L comparisons, explicit evidence boundaries, and targeted management recommendations.
+  * `PPA03_EvidenceStatement_Ricks_Janica.pdf` — Concise 215-word evidence statement justifying visual hierarchy, information restraint, and audience adaptation decisions.
+* **Core Competency:** Transforming verified quantitative analysis into clear, accessible, decision-ready visual communication in Microsoft PowerPoint.
+
+### 📁 `PPA-04_Integrated_Portfolio/`
+* **Deliverables:**
+  * `PPA04_IntegratedTechnologyPortfolio_Ricks_Janica.pdf` — Culminating integrated portfolio brief synthesizing evidence across **ATL-02 (Excel)**, **ATL-03 (PowerPoint)**, and **ATL-06 (Microsoft 365 Integrated Business Project)** to demonstrate three cross-artifact competency claims, professional growth, and workplace readiness.
+* **Core Competency:** Selecting, connecting, and governing multiple Microsoft 365 tools (Excel, OneDrive, Microsoft Teams, Word, and PowerPoint) within a unified workflow that eliminates duplicate sources of truth while maintaining security and responsible-AI standards.
+
+---
+
+## Core Technical & Professional Competencies
+
+* **Data Modeling & Verification:** Dynamic spreadsheet design (`SUMIFS`, `INDEX/MATCH`, Data Validation, automated reconciliation checks) and separation of raw records from executive reporting.
+* **Executive & Staff Communication:** Adapting complex operational and financial findings across formal business letters, staff standard operating guides, and leadership slide decks.
+* **Cloud Workspace & Collaboration Governance:** Structuring shared OneDrive directories, enforcing `Request_ID` naming conventions, managing role-based permissions, and coordinating team reviews in Microsoft Teams.
+* **Ethical Stewardship & Responsible AI (SG-110):** Applying Ecclesia College’s **SG-110 Responsible Artificial Intelligence Guide** (`ASK → EVALUATE → VERIFY → APPLY → DISCLOSE`), protecting sensitive data, and ensuring human verification across all deliverables.
